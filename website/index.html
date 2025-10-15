@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A modern, responsive starter website." />
+    <meta name="theme-color" content="#0f172a" />
+    <title>Nova — Modern Starter Site</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg" />
+    <link rel="preload" as="image" href="./assets/img/hero.svg" />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="brand" href="#home" aria-label="Nova home">
+          <svg width="28" height="28" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#6366f1" />
+                <stop offset="100%" stop-color="#22d3ee" />
+              </linearGradient>
+            </defs>
+            <rect x="4" y="4" width="40" height="40" rx="10" fill="url(#g)" />
+            <path d="M14 32 L14 16 L20.5 26 L27 16 L27 32" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Nova</span>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <ul id="primary-navigation" class="nav-links" data-open="false">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn btn--sm" href="#contact">Get Started</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="home" class="section hero">
+        <div class="container grid-2">
+          <div class="hero-copy">
+            <h1>Build faster with a modern starter</h1>
+            <p class="lead">Clean, responsive, and accessible. Launch your idea with a beautiful baseline in minutes.</p>
+            <div class="actions">
+              <a class="btn" href="#contact">Get Started</a>
+              <a class="btn btn--ghost" href="#features">Learn More</a>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <img src="./assets/img/hero.svg" alt="Abstract colorful gradient illustration" />
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section features">
+        <div class="container">
+          <header class="section-header">
+            <h2>Everything you need to start</h2>
+            <p class="muted">Thoughtful defaults so you focus on your product.</p>
+          </header>
+
+          <div class="features-grid">
+            <article class="card">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12 2l9 4.5v10.9L12 22l-9-4.6V6.6L12 2zm0 2.2L5 7v8.2l7 3.6 7-3.6V7l-7-2.8z"/></svg>
+              </div>
+              <h3>Responsive by default</h3>
+              <p>Mobile-first layouts that adapt from phones to desktops without extra work.</p>
+            </article>
+
+            <article class="card">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M4 4h16v2H4V4zm0 6h10v2H4v-2zm0 6h16v2H4v-2z"/></svg>
+              </div>
+              <h3>Clean, semantic HTML</h3>
+              <p>Accessible structure with headings, landmarks, and sensible defaults.</p>
+            </article>
+
+            <article class="card">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 5v5.6l4 2.4-.9 1.5L11 13V7h2z"/></svg>
+              </div>
+              <h3>Fast to customize</h3>
+              <p>Simple CSS variables and utility classes make theming a breeze.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="container grid-2">
+          <div>
+            <h2>About Nova</h2>
+            <p>Nova is a minimal, modern starter website. It ships with a polished layout, accessible components, and a tiny script for interactivity. Use it as a launchpad for your next idea.</p>
+            <ul class="checks">
+              <li>Responsive grid and typography</li>
+              <li>Dark mode support</li>
+              <li>Zero build tools required</li>
+            </ul>
+          </div>
+          <div class="about-box">
+            <h3>What you get</h3>
+            <ul>
+              <li>Landing page with hero and features</li>
+              <li>Sticky header and mobile menu</li>
+              <li>Starter styles and variables</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container">
+          <header class="section-header">
+            <h2>Contact</h2>
+            <p class="muted">Have questions? Send a quick message.</p>
+          </header>
+
+          <form id="contactForm" class="contact-form" action="#" method="post" novalidate>
+            <div class="grid-2">
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" required autocomplete="name" />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" required autocomplete="email" />
+              </label>
+            </div>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+            <button class="btn" type="submit">Send Message</button>
+            <p id="formMsg" class="form-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Nova. All rights reserved.</p>
+        <ul class="social">
+          <li><a href="#" aria-label="Twitter">Twitter</a></li>
+          <li><a href="#" aria-label="GitHub">GitHub</a></li>
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="./assets/js/main.js" defer></script>
+  </body>
+</html>
